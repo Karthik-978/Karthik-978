@@ -20,17 +20,59 @@ I enjoy understanding how things work, experimenting with technologies, and turn
 - 💻 Interested in: Full-stack development, problem solving, and useful developer tools.
 - 🤝 Collaboration: Learning through team projects and shared codebases.
 - 🎯 Approach: Learn continuously, build thoughtfully, and improve through feedback.
-02 / TECHNOLOGIES & TOOLS
-The tools and technologies I've worked with or explored:
-<div align="center">
-Programming languages
-<img src="https://skillicons.dev/icons?i=python,typescript,javascript&theme=dark" alt="Python, TypeScript and JavaScript" />
-Frontend development
-<img src="https://skillicons.dev/icons?i=react,vite,html,css&theme=dark" alt="React, Vite, HTML and CSS" />
-Backend and API development
-<img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" />
-Tools and workflow
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub and Visual Studio Code" /></div>03 / FEATURED PROJECTS
+
+## `02 / TECHNOLOGIES & TOOLS`
+
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python" width="35" align="center" />
+  &nbsp; **Python**
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=typescript" width="35" align="center" />
+  &nbsp; **TypeScript**
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=javascript" width="35" align="center" />
+  &nbsp; **JavaScript**
+</p>
+
+### 🎨 Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react" width="35" align="center" />
+  &nbsp; **React**
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=vite" width="35" align="center" />
+  &nbsp; **Vite**
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=html" width="35" align="center" />
+  &nbsp; **HTML5**
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=css" width="35" align="center" />
+  &nbsp; **CSS3**
+</p>
+
+### ⚙️ Backend & API Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi" width="35" align="center" />
+  &nbsp; **FastAPI**
+</p>
+
+### 🛠️ Tools & Development Workflow
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git" width="35" align="center" />
+  &nbsp; **Git**
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=github" width="35" align="center" />
+  &nbsp; **GitHub**
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=vscode" width="35" align="center" />
+  &nbsp; **Visual Studio Code**
+</p>
+
+03 / FEATURED PROJECTS
 A selection of projects from my GitHub:
 <table>
   <tr>
