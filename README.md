@@ -117,65 +117,69 @@ motto: "Learn by building."
 
 <div align="center">
 
-## `02` — MY TECHNOLOGY UNIVERSE
 
-*The tools I use to turn ideas into software.*
+<div align="center">
+
+## `02` — MY TECH STACK
+
+*The technologies I actively work with.*
 
 </div>
 
-### Programming Languages
+### 01 / Programming Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,c&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark" />
 </p>
-
-<p align="center">
-  <sub>Python · Java · JavaScript · TypeScript · C</sub>
-</p>
-
-### Frontend & UI Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind&theme=dark" />
-</p>
-
-<p align="center">
-  <sub>HTML5 · CSS3 · React · Vite · Tailwind CSS</sub>
-</p>
-
-### Backend & Application Development
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flask,nodejs,fastapi,firebase&theme=dark" />
-</p>
-
-<p align="center">
-  <sub>Flask · Node.js · FastAPI · Firebase · REST APIs</sub>
-</p>
-
-### AI, Computer Vision & Data
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=opencv,mongodb,mysql&theme=dark" />
-</p>
-
-<p align="center">
-  <sub>OpenCV · Computer Vision · DeepFace · OCR · MongoDB · SQL · Firestore</sub>
-</p>
-
-### Automation & Developer Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,playwright&theme=dark" />
-</p>
-
-<p align="center">
-  <sub>Git · GitHub · VS Code · Playwright · Capacitor</sub>
-</p>
-
----
 
 <div align="center">
+<strong>Python</strong> &nbsp; • &nbsp;
+<strong>JavaScript</strong> &nbsp; • &nbsp;
+<strong>TypeScript</strong>
+</div>
+
+<br/>
+
+### 02 / Frontend Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,vite,html,css&theme=dark" />
+</p>
+
+<div align="center">
+<strong>React</strong> &nbsp; • &nbsp;
+<strong>Vite</strong> &nbsp; • &nbsp;
+<strong>HTML5</strong> &nbsp; • &nbsp;
+<strong>CSS3</strong>
+</div>
+
+<br/>
+
+### 03 / Backend Development
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" />
+</p>
+
+<div align="center">
+<strong>FastAPI</strong> &nbsp; • &nbsp;
+<strong>REST API Development</strong>
+</div>
+
+<br/>
+
+### 04 / Tools & Workflow
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+</p>
+
+<div align="center">
+<strong>Git</strong> &nbsp; • &nbsp;
+<strong>GitHub</strong> &nbsp; • &nbsp;
+<strong>Visual Studio Code</strong>
+</div>
+
 
 ## `03` — FEATURED PROJECTS
 
